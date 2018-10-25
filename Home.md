@@ -1,1 +1,2 @@
-Welcome to the Benvenuti wiki!
+# Benvenuti
+**Nota:** questo documento, così come tutto il github di squadra è pubblico, se iniziaste ad essere gelosi della vostra proprietà intellettuale potreste fare upgrade a github premium gratis con la vostra mail universitaria. Questo vi permette di creare repo private sotto i vostri account personali da condividere solo con persone scelte.
