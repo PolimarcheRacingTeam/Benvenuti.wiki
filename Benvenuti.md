@@ -1,5 +1,3 @@
-# Benvenuti
-
 # Link utili
 Condivisione file semplici: https://univpm.sharepoint.com/sites/efsae
 
