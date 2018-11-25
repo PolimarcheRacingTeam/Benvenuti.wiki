@@ -1,1 +1,4 @@
-Work in Progress
+Dal 2018 abbiamo implementato l'uso del can bus al posto dei singoli fili.
+Il fili can bus consiste in 4 cavi, uno per 5V, uno per GND e due per la comunicazione Can high e Can low, questi due sono intrecciati e si consiglia di intrecciare anche i  cavi dell'alimentazione.
+Abbiamo testato la comincazione tra un arduino (UNO) e un Raspberry. Usando per arduino una shield aggiuntiva realizzata da noi, con solo il transceiver.  Mentre per il Rasberry abbiamo dovuto usare una shield piu complessa con il transceiver e l'integrato mcp2515 per far in modo di rendere leggibili i segnali Can alla rasberry.
+Ogni sensore comunichera in analogico o in digitale con il noto piu vicino. Il nodo fatto da una scheda nucleo che ha predisposta la comincazione can e ha bisogno del solo transceiver. Ogni nodo sara considerato un ramo della linea Bus che finira in un nodo prima della Motec in modo da ri-trasformare i segnali in analogico ed essere letti correttamente dalla Motec.
